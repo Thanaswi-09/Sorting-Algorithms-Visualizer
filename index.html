@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sorting Algorithms Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Sorting Algorithms Visualizer</h1>
+
+<div class="controls">
+    <input type="text" id="arrayInput" placeholder="Example: 5,3,8,2,6">
+    
+    <select id="algorithm">
+        <option value="bubble">Bubble Sort</option>
+        <option value="selection">Selection Sort</option>
+        <option value="insertion">Insertion Sort</option>
+        <option value="merge">Merge Sort</option>
+        <option value="quick">Quick Sort</option>
+    </select>
+
+    <button onclick="startSort()">Start</button>
+    <button onclick="generateRandom()">Random</button>
+</div>
+
+<div id="bars"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
